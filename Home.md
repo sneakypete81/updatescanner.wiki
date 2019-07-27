@@ -32,3 +32,7 @@ Finally, describe what actually happened:
  1. Download the Old and New HTML text.
  1. Use a diff tool to see what has changed (eg. http://winmerge.org).
 
+### Why do some websites not work?
+Update Scanner looks for changes in a web page's HTML content, so websites that use Javascript to load content won't always work.
+
+Sometimes these sites have an option to fall back to HTML-only mode. You could try using [NoScript](https://addons.mozilla.org/firefox/addon/noscript/) (or similar) to view the website with Javascript disabled before adding a page to Update Scanner.
