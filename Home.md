@@ -35,4 +35,4 @@ Finally, describe what actually happened:
 ### Why do some websites not work?
 Update Scanner looks for changes in a web page's HTML content, so websites that use Javascript to load content won't always work.
 
-Sometimes these sites have an option to fall back to HTML-only mode. You could try using [Quick JS Switcher](https://addons.mozilla.org/irefox/addon/quick-js-switcher/) (or similar) to view the website with Javascript disabled before adding a page to Update Scanner.
+Sometimes these sites have an option to fall back to HTML-only mode. You could try using [Quick JS Switcher](https://addons.mozilla.org/firefox/addon/quick-js-switcher/) (or similar) to view the website with Javascript disabled before adding a page to Update Scanner.
